@@ -10,7 +10,11 @@ This repository holds my portfolio artifacts for CS 300. Both projects were buil
 ## Artifacts
 
 - **Project One: Pseudocode and Runtime Analysis** (`CS 300 Project One Pseudocode and Runtime Analysis.docx`): pseudocode for loading and searching the course data with a vector, a hash table, and a binary search tree, plus a line-by-line runtime analysis, a memory comparison, and my recommendation of which structure to use.
+- **Project One Milestones** (`CS 300 Project One Milestone One Vector Pseudocode.docx`, `CS 300 Project One Milestone Two Hash Table Pseudocode.docx`, `CS 300 Project One Milestone Three Binary Search Tree Pseudocode.docx`): the pseudocode I wrote for each data structure before combining them into the final analysis.
 - **Project Two: Advising Assistance Program** (`ProjectTwo.cpp`): working C++ code that loads the course file, validates every line, stores the courses in a hash table, prints the full course list in alphanumeric order, and looks up a single course with its prerequisites.
+- **Course data file** (`CS 300 ABCU_Advising_Program_Input.csv`): the ABCU course data the program reads. Put it in the same folder as the compiled program and press Enter at the file name prompt to load it.
+
+To build and run the program: `g++ -std=c++11 -o ProjectTwo ProjectTwo.cpp`, then `./ProjectTwo`.
 
 ## Reflection
 
